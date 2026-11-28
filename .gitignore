@@ -1,0 +1,15 @@
+# Python runtime / venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# mtkclient runtime-generated (safety; submodule tracks its own ignores)
+.state
+hwparam.json
+logs/
+*.log
+
+# OS junk
+Thumbs.db
+.DS_Store
